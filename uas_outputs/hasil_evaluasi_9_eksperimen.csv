@@ -1,0 +1,10 @@
+Arsitektur,Skenario,Clean_Acc (%),Clean_MacroF1 (%),Field_Acc (%),Field_Prec (%),Field_Rec (%),Field_MacroF1 (%),Drop_Acc (%),Total_Params,Model_Size (MB),Inferensi (ms/img),Model_Path
+ResNet50,S3_Lapangan_Balanced,100.0,100.0,97.78,95.45,97.06,95.94,2.22,24113284,227.76,48.52,uas_outputs/models/ResNet50_S3_Lapangan_Balanced.keras
+MobileNetV2,S3_Lapangan_Balanced,97.78,97.51,94.44,91.51,95.5,92.99,3.33,2586948,26.53,42.7,uas_outputs/models/MobileNetV2_S3_Lapangan_Balanced.keras
+EfficientNetB0,S3_Lapangan_Balanced,98.89,98.48,94.44,90.97,94.55,92.01,4.44,4378535,43.36,73.1,uas_outputs/models/EfficientNetB0_S3_Lapangan_Balanced.keras
+EfficientNetB0,S2_Geometris,97.78,96.36,93.33,91.26,92.13,90.59,4.44,4378535,43.36,86.83,uas_outputs/models/EfficientNetB0_S2_Geometris.keras
+MobileNetV2,S2_Geometris,97.78,98.0,92.22,87.97,94.45,90.34,5.56,2586948,26.53,47.89,uas_outputs/models/MobileNetV2_S2_Geometris.keras
+ResNet50,S2_Geometris,98.89,98.48,92.22,93.1,89.52,90.29,6.67,24113284,227.76,54.09,uas_outputs/models/ResNet50_S2_Geometris.keras
+MobileNetV2,S1_Baseline,97.78,97.39,85.56,82.95,85.63,80.65,12.22,2586948,26.53,231.15,uas_outputs/models/MobileNetV2_S1_Baseline.keras
+EfficientNetB0,S1_Baseline,97.78,96.36,77.78,77.1,82.94,74.8,20.0,4378535,43.36,265.55,uas_outputs/models/EfficientNetB0_S1_Baseline.keras
+ResNet50,S1_Baseline,100.0,100.0,75.56,80.23,78.77,73.24,24.44,24113284,227.76,179.89,uas_outputs/models/ResNet50_S1_Baseline.keras

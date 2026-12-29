@@ -1,0 +1,17 @@
+{
+  "best_architecture": "ResNet50",
+  "best_scenario": "S3_Lapangan_Balanced",
+  "class_names": [
+    "cordana",
+    "healthy",
+    "pestalotiopsis",
+    "sigatoka"
+  ],
+  "img_size": [
+    224,
+    224
+  ],
+  "field_macro_f1": 95.94,
+  "clean_macro_f1": 100.0,
+  "tensorflow_version": "2.21.0"
+}

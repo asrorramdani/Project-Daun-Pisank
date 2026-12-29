@@ -1,0 +1,8 @@
+﻿venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+uas_outputs/models/
+uas_outputs/best_model_uas.keras
