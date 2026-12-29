@@ -1,4 +1,4 @@
-# 🌿 Klasifikasi Penyakit Daun Pisang (BananaLSD) — UAS Deep Learning
+# 🌿Analisis Perbandingan Arsitektur CNN dan Pengaruh Augmentasi Data terhadap Generalisasi Model dalam Klasifikasi Penyakit Daun Pisang pada Citra Lapangan
 
 Aplikasi web interaktif berbasis **Python** dan **Streamlit** (*Dark Bento Grid*) untuk membandingkan performa **3 arsitektur CNN** (**MobileNetV2**, **EfficientNetB0**, dan **ResNet50**) pada **3 skenario augmentasi data** menggunakan dataset **BananaLSD (`OriginalSet`)**, dilengkapi interpretabilitas visual **Grad-CAM**.
 
