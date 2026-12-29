@@ -34,7 +34,7 @@ MODELS_DIR = BASE_OUT / "models"
 PLOTS_DIR = BASE_OUT / "plots"
 
 # Nanti ganti USERNAME & NAMA_REPO setelah rilis di GitHub (Langkah 4)
-MODEL_URL = "https://github.com/USERNAME/NAMA_REPO/releases/download/v1.0/best_model_uas.keras"
+MODEL_URL = "https://github.com/asrorramdani/Project-Daun-Pisank/releases/download/v1.0/best_model_uas.keras"
 
 
 def ensure_best_model() -> Path:
