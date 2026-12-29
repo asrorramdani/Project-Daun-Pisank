@@ -36,7 +36,6 @@ PLOTS_DIR = BASE_OUT / "plots"
 # Nanti ganti USERNAME & NAMA_REPO setelah rilis di GitHub (Langkah 4)
 MODEL_URL = "https://github.com/asrorramdani/Project-Daun-Pisank/releases/download/v1.0/best_model_uas.keras"
 
-
 def ensure_best_model() -> Path:
     """Download model terbaik dari GitHub Releases jika belum ada (di cloud)."""
     if BEST_MODEL_PATH.exists():
